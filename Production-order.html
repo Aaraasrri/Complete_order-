@@ -20,7 +20,6 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 ::-webkit-scrollbar-track{background:var(--sur2)}
 ::-webkit-scrollbar-thumb{background:var(--bdr);border-radius:3px}
 
-/* -- HEADER -- */
 #hdr{
   position:sticky;top:0;z-index:100;
   background:var(--sur);border-bottom:2px solid var(--blue);
@@ -29,7 +28,7 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 }
 .brand{display:flex;align-items:center;gap:10px}
 .bico{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,#1a6fc4,#0d4f9e);
-  display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+  display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;color:#fff}
 .brand h1{font-size:16px;font-weight:700;color:var(--text);white-space:nowrap}
 .brand h1 span{color:var(--blue)}
 .hdr-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -47,14 +46,7 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 .upl-comp{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
 .upl-pend.loaded{background:var(--blue);color:#fff;border-color:var(--blue)}
 .upl-comp.loaded{background:var(--amber);color:#fff;border-color:var(--amber)}
-#fiP,#fiC{display:none}
 
-.status-legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.sl-item{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--muted)}
-.sl-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
-.sl-dot.pend{background:var(--blue)} .sl-dot.prog{background:var(--amber)} .sl-dot.comp{background:var(--green)}
-
-/* -- NAV -- */
 #nav{
   background:var(--sur);border-bottom:1px solid var(--bdr);
   display:flex;align-items:flex-end;padding:0 20px;gap:2px;
@@ -71,19 +63,16 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
   color:var(--dim);transition:all .15s;flex-shrink:0}
 .tab.on .tn{background:var(--blue);color:#fff;border-color:var(--blue)}
 
-/* -- PAGES -- */
 .pg{display:none;padding:20px;animation:fadein .2s ease}
 .pg.on{display:block}
 @keyframes fadein{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 
-/* -- CARD -- */
 .card{background:var(--sur);border:1px solid var(--bdr);border-radius:var(--r);
   padding:18px;margin-bottom:18px;box-shadow:var(--sh)}
 .ct{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;
   letter-spacing:.7px;margin-bottom:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .ct::before{content:'';width:3px;height:13px;background:var(--blue);border-radius:2px;flex-shrink:0}
 
-/* -- UPLOAD ZONE -- */
 .upload-zone{border:2px dashed var(--bdr);border-radius:var(--r);padding:48px 20px;
   text-align:center;margin-bottom:18px;background:var(--sur);}
 .upload-zone .uz-icon{font-size:36px;margin-bottom:12px}
@@ -91,7 +80,6 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 .upload-zone p{font-size:12px;color:var(--dim);margin-bottom:18px;line-height:1.6}
 .uz-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 
-/* -- KPI ROW -- */
 .kpi-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
 .kpi{background:var(--sur);border:1px solid var(--bdr);border-radius:var(--r);
   padding:14px 16px;flex:1;min-width:110px;box-shadow:var(--sh);border-top:3px solid var(--bdr)}
@@ -106,7 +94,6 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 .kpi.comp .kv{color:var(--green)} .kpi.total .kv{color:#7c3aed}
 .kpi .ks{font-size:11px;color:var(--muted);margin-top:3px}
 
-/* -- UNIT BOXES -- */
 .ubox-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
 .ubox{background:var(--sur);border:1px solid var(--bdr);border-radius:var(--r);
   padding:14px 16px;flex:1;min-width:150px;box-shadow:var(--sh);border-top:3px solid var(--bdr)}
@@ -121,7 +108,6 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
 .ubox .ustat.prog{background:#fffbeb} .ubox .ustat.prog .uv{color:var(--amber)}
 .ubox .ustat.comp{background:#f0fdf4} .ubox .ustat.comp .uv{color:var(--green)}
 
-/* -- CHART GRIDS -- */
 .cg2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
 .cg3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-bottom:18px}
 @media(max-width:1100px){.cg3{grid-template-columns:1fr 1fr}}
@@ -132,7 +118,6 @@ html,body{font-family:var(--font);background:var(--bg);color:var(--text);font-si
   padding:18px;box-shadow:var(--sh);margin-bottom:18px}
 .cbox-wide canvas{max-height:300px}
 
-/* -- FILTERS -- */
 .fr{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:18px}
 .fg{display:flex;flex-direction:column;gap:4px}
 .fg label{font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.5px;font-weight:700}
@@ -145,7 +130,6 @@ select{
 }
 select:focus{border-color:var(--blue)} select:disabled{opacity:.4;cursor:not-allowed}
 
-/* -- MOM STRIP -- */
 .mstrip{display:flex;flex-wrap:wrap;gap:10px}
 .mc{background:var(--sur);border:1px solid var(--bdr);border-radius:var(--r);
   padding:10px 12px;flex:1;min-width:120px;box-shadow:var(--sh)}
@@ -157,7 +141,6 @@ select:focus{border-color:var(--blue)} select:disabled{opacity:.4;cursor:not-all
 .mc .mval .ml{font-size:9px;color:var(--dim);text-transform:uppercase;margin-top:1px}
 .mc .mval.pend .mv{color:var(--blue)} .mc .mval.prog .mv{color:var(--amber)} .mc .mval.comp .mv{color:var(--green)}
 
-/* -- TABLE -- */
 .tw{overflow-x:auto;border-radius:var(--r);border:1px solid var(--bdr)}
 table{width:100%;border-collapse:collapse;font-size:12px}
 thead tr{background:var(--sur2)}
@@ -176,7 +159,6 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
 .badge.prog{background:#fef3c7;color:#92400e}
 .badge.comp{background:#d1fae5;color:#065f46}
 
-/* -- PAGER -- */
 .pager{display:flex;align-items:center;gap:5px;margin-top:12px;flex-wrap:wrap}
 .pager button{background:var(--sur2);border:1px solid var(--bdr);color:var(--muted);
   padding:4px 10px;border-radius:5px;cursor:pointer;font-family:var(--font);font-size:12px;transition:all .12s}
@@ -187,12 +169,11 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
 .empty{text-align:center;padding:40px 16px;color:var(--dim)}
 .empty .ei{font-size:32px;margin-bottom:8px}
 
-/* -- TOAST -- */
 #toast{position:fixed;bottom:20px;right:20px;z-index:9999;background:var(--sur);
   border:1px solid var(--bdr);padding:10px 16px;border-radius:8px;font-size:13px;
   color:var(--text);box-shadow:0 4px 20px rgba(0,0,0,.12);
   opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s;
-  pointer-events:none;display:flex;align-items:center;gap:8px;}
+  pointer-events:none;display:flex;align-items:center;gap:8px;max-width:400px;}
 #toast.show{opacity:1;transform:none}
 #toast .td{width:7px;height:7px;border-radius:50%;flex-shrink:0}
 #toast.ok .td{background:var(--green)} #toast.er .td{background:var(--red)} #toast.in .td{background:var(--blue)}
@@ -204,50 +185,39 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
 </head>
 <body>
 
-<!-- HEADER -->
 <header id="hdr">
   <div class="brand">
-    <div class="bico"></div>
-    <h1>Production Order Dashboard</h1>
+    <div class="bico">&#9881;</div>
+    <h1>Production Order <span>Dashboard</span></h1>
   </div>
   <div class="hdr-r">
     <div class="tspill">Updated: <strong id="tsLbl">—</strong></div>
-    <!-- <div class="status-legend">
-      <span class="sl-item"><span class="sl-dot pend"></span>Pending</span>
-      <span class="sl-item"><span class="sl-dot prog"></span>In Progress</span>
-      <span class="sl-item"><span class="sl-dot comp"></span>Completed</span>
-    </div> -->
-
   </div>
 </header>
 
-<!-- NAV -->
 <nav id="nav">
   <div class="tab on" onclick="goTab(0)"><span class="tn">1</span>Overview</div>
-
   <div class="tab"    onclick="goTab(1)"><span class="tn">2</span>Details</div>
   <div class="tab"    onclick="goTab(2)"><span class="tn">3</span>Charts</div>
-
 </nav>
 
 <!-- TAB 1 — OVERVIEW -->
 <div class="pg on" id="pg0">
-<div id="pg0-upload" class="upload-zone" style="display:none;">
-    <div class="uz-icon">📊</div>
-    <h3>🔄 Auto-loading Excel files...</h3>
+  <div id="pg0-upload" class="upload-zone" style="display:none;">
+    <div class="uz-icon">&#128202;</div>
+    <h3>&#128260; Auto-loading Excel files...</h3>
     <p>Loading Complete order.xlsx &amp; production-order.xlsx<br><small>Fallback: Manual upload buttons below</small></p>
     <div class="uz-btns">
-    <button class="upl-btn upl-comp" id="btnComp" onclick="document.getElementById('fiC').click()">📊 Load Complete Orders</button>
-    <input type="file" id="fiC" accept=".xlsx,.xls" onchange="onFile(event)" style="display:none"/>
-    <button class="upl-btn upl-pend" id="btnPend" onclick="document.getElementById('fiP').click()">⏳ Load Pending Orders</button>
-    <input type="file" id="fiP" accept=".xlsx,.xls" onchange="onFile(event)" style="display:none"/>
+      <button class="upl-btn upl-comp" id="btnComp" onclick="document.getElementById('fiC').click()">&#128202; Load Complete Orders</button>
+      <input type="file" id="fiC" accept=".xlsx,.xls" onchange="onFile(event)" style="display:none"/>
+      <button class="upl-btn upl-pend" id="btnPend" onclick="document.getElementById('fiP').click()">&#9203; Load Pending Orders</button>
+      <input type="file" id="fiP" accept=".xlsx,.xls" onchange="onFile(event)" style="display:none"/>
     </div>
   </div>
 
   <div id="pg0-body" style="display:none">
-    <!-- Filters -->
     <div class="card">
-      <div class="ct">Filters <span style="font-size:11px;color:var(--dim);">(Dynamic updates all charts & metrics)</span></div>
+      <div class="ct">Filters <span style="font-size:11px;color:var(--dim);">(Dynamic updates all charts &amp; metrics)</span></div>
       <div class="fr" id="pg0Filters">
         <div class="fg"><label>Unit</label><select id="f0Unit" onchange="renderOverview()"><option value="all">All Units</option></select></div>
         <div class="fg"><label>Year</label><select id="f0Year" onchange="renderOverview()"><option value="all">All Years</option></select></div>
@@ -255,31 +225,25 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
         <div class="fg"><label>Day</label><select id="f0Day" onchange="renderOverview()"><option value="all">All Days</option></select></div>
       </div>
     </div>
-    <!-- Content -->
     <div class="kpi-row" id="kpiRow"></div>
     <div class="ubox-row" id="unitBoxes"></div>
-<div class="cg2">
-      <div class="cbox"><div class="ct">Status Distribution</div><canvas id="cStatusDonut"></canvas></div>
-      <div class="cbox"><div class="ct">Unit-wise Orders</div><canvas id="cUnitBar"></canvas></div>
-    </div>
-<div class="cg2">
-      <div class="cbox"><div class="ct">Unit Status</div><canvas id="cUnitStatus"></canvas></div>
-      <div class="cbox"><div class="ct">Year-wise</div><canvas id="cYearBar"></canvas></div>
+    <div class="cg2">
+      <div class="cbox"><div class="ct">Status Distribution</div><canvas id="cOvDonut"></canvas></div>
+      <div class="cbox"><div class="ct">Unit-wise Orders</div><canvas id="cOvUnitBar"></canvas></div>
     </div>
     <div class="cg2">
-      <div class="cbox"><div class="ct">Month-wise</div><canvas id="cMonthBar"></canvas></div>
-      <div class="cbox"><div class="ct">Day-wise</div><canvas id="cDayBar"></canvas></div>
+      <div class="cbox"><div class="ct">Unit Status</div><canvas id="cOvUnitStatus"></canvas></div>
+      <div class="cbox"><div class="ct">Year-wise</div><canvas id="cOvYearBar"></canvas></div>
+    </div>
+    <div class="cg2">
+      <div class="cbox"><div class="ct">Month-wise</div><canvas id="cOvMonthBar"></canvas></div>
+      <div class="cbox"><div class="ct">Day-wise</div><canvas id="cOvDayBar"></canvas></div>
     </div>
   </div>
 </div>
 
-
-
-
-<!-- TAB 4 — DETAILS -->
-
+<!-- TAB 2 — DETAILS -->
 <div class="pg" id="pg1">
-
   <div class="card">
     <div class="ct">Filter Records</div>
     <div class="fr">
@@ -322,10 +286,8 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
   </div>
 </div>
 
-<!-- TAB 5 — CHARTS -->
-
+<!-- TAB 3 — CHARTS -->
 <div class="pg" id="pg2">
-
   <div class="card">
     <div class="ct">Filters</div>
     <div class="fr">
@@ -351,233 +313,285 @@ tfoot td{padding:8px 11px;background:var(--sur2);font-weight:700;color:var(--blu
 <div id="toast"><span class="td"></span><span id="tmsg"></span></div>
 
 <script>
-/* ---------- CONSTANTS ---------- */
-const MABB  = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const MFULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-const PAGE  = 50;
-const STATUSES = ['Close Shorted','Cancelled','Unreleased','In Progress','Completed'];
-const SC = {
+/* ===== CONSTANTS ===== */
+var MABB  = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var MFULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+var PAGE_SIZE = 50;
+var STATUSES = ['Close Shorted','Cancelled','Unreleased','In Progress','Completed'];
+var SC = {
   'Close Shorted':{ bg:'rgba(26,111,196,.82)',  bd:'#1a6fc4', lite:'rgba(26,111,196,.12)' },
-  'Cancelled':{ bg:'rgba(239,68,68,.82)', bd:'#dc2626', lite:'rgba(239,68,68,.12)' },
-  'Unreleased':{ bg:'rgba(245,158,11,.82)', bd:'#d97706', lite:'rgba(245,158,11,.12)' },
-  'In Progress':{ bg:'rgba(217,119,6,.82)',   bd:'#d97706', lite:'rgba(217,119,6,.12)'  },
-  'Completed'  :{ bg:'rgba(30,158,87,.82)',   bd:'#1e9e57', lite:'rgba(30,158,87,.12)'  },
+  'Cancelled':    { bg:'rgba(239,68,68,.82)',   bd:'#dc2626', lite:'rgba(239,68,68,.12)' },
+  'Unreleased':   { bg:'rgba(245,158,11,.82)',  bd:'#d97706', lite:'rgba(245,158,11,.12)' },
+  'In Progress':  { bg:'rgba(217,119,6,.82)',   bd:'#d97706', lite:'rgba(217,119,6,.12)' },
+  'Completed':    { bg:'rgba(30,158,87,.82)',   bd:'#1e9e57', lite:'rgba(30,158,87,.12)' }
 };
-const UC = {
+var UC = {
   'DCD': {bg:'rgba(217,119,6,0.8)', bd:'#d97706'},
-  'IMD': {bg:'rgba(30,158,87,0.8)', bd:'#1e9e57'}, 
+  'IMD': {bg:'rgba(30,158,87,0.8)',  bd:'#1e9e57'},
   'TRD': {bg:'rgba(26,111,196,0.8)', bd:'#1a6fc4'}
 };
 
+/* ===== STATE ===== */
+var allData       = [];
+var completeData  = [];
+var pendingData   = [];
+var detailData    = [];
+var detailPage    = 1;
+var CH = {};
 
-/* ---------- STATE ---------- */
-let allData    = [];
-let detailData = [];
-let detailPage = 1;
-const CH = {};
-
-let completeData = [];
-let pendingData  = [];
-
-/* ---------- NAVIGATION ---------- */
-function goTab(i){
-  document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',i===j));
-  document.querySelectorAll('.pg').forEach((p,j)=>p.classList.toggle('on',i===j));
+/* ===== NAVIGATION ===== */
+function goTab(i) {
+  document.querySelectorAll('.tab').forEach(function(t, j) { t.classList.toggle('on', i === j); });
+  document.querySelectorAll('.pg').forEach(function(p, j) { p.classList.toggle('on', i === j); });
 }
 
-/* ---------- FILE LOADING ---------- */
-function onFile(e){
-  const f=e.target.files[0]; if(!f) return; e.target.value='';
-  const rd=new FileReader();
-  rd.onload=ev=>{
-    try{
-      const wb=XLSX.read(ev.target.result,{type:'array',cellDates:false});
-      parseFile(wb,f.name);
-    }catch(ex){ toast('Parse error: '+ex.message,'er'); }
+/* ===== FILE LOADING ===== */
+function onFile(e) {
+  var f = e.target.files[0];
+  if (!f) return;
+  e.target.value = '';
+  var rd = new FileReader();
+  rd.onload = function(ev) {
+    try {
+      var wb = XLSX.read(ev.target.result, {type:'array', cellDates:false});
+      parseFile(wb, f.name);
+    } catch (ex) {
+      toast('Parse error: ' + ex.message, 'er');
+      console.error(ex);
+    }
   };
-  rd.onerror=()=>toast('Cannot read file.','er');
+  rd.onerror = function() { toast('Cannot read file.', 'er'); };
   rd.readAsArrayBuffer(f);
 }
 
-
-function parseFile(wb,fname,type){
-  console.log(`=== PARSING ${fname} ===`);
-  const sn  = wb.SheetNames[0];
+function parseFile(wb, fname) {
+  console.log('=== PARSING ' + fname + ' ===');
+  var sn = wb.SheetNames[0];
   console.log('Sheet:', sn);
-  const raw = XLSX.utils.sheet_to_json(wb.Sheets[sn],{header:1,defval:''});
-  console.log('Raw rows:', raw.length, 'Sample:', JSON.stringify(raw.slice(0,3),null,2));
-  
-  if(raw.length<2){ toast('Sheet empty.','er'); console.error('EMPTY SHEET'); return; }
+  var raw = XLSX.utils.sheet_to_json(wb.Sheets[sn], {header:1, defval:''});
+  console.log('Raw rows:', raw.length, 'Sample:', JSON.stringify(raw.slice(0, 3)));
 
-  const hdr = raw[0].map(h =>
-  String(h)
-    .toLowerCase()
-    .replace(/[\n\r]/g,' ')
-    .replace(/[."']/g,'')
-    .replace(/\s+/g,' ')
-    .trim()
-);
-  console.log('Headers:', hdr);
+  if (raw.length < 2) { toast('Sheet is empty or has no data rows.', 'er'); return; }
 
-  // Find columns by partial name match
-  const ci = (names, fb) => {
-  if (!Array.isArray(names)) names = [names];
+  /* Normalize header names */
+  var hdr = raw[0].map(function(h) {
+    return String(h)
+      .toLowerCase()
+      .replace(/[\n\r]/g, ' ')
+      .replace(/[."']/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  });
+  console.log('Normalized headers:', hdr);
 
-  for (let name of names) {
-    if (!name) continue; // 🔥 skip invalid
-
-    const key = String(name).toLowerCase();
-
-    const i = hdr.findIndex(h => 
-      typeof h === 'string' && h.includes(key)
-    );
-
-    if (i >= 0) return i;
-  }
-  return fb;
-};
- const IX = {
-  no:    ci(['ord no','order no'], 0),
-  item:  ci(['item'], 1),
-  desc:  ci(['item desc','item description'], 2),
-
-  od:    ci(['ord date','order date'], 4),
-
-  status:ci(['status'], hdr.findIndex(h => h.includes('status'))),
-
-  unit:  ci(['unit'], hdr.findIndex(h => h.includes('unit'))),
-
-  qty:   ci(['order qty','qty'], 9),
-
-  period:ci(['period','month'], 16),
-  year:  ci(['year'], 20),
-};
-  console.log('Column indices:', IX);
-  console.log("HEADER:", hdr);
-  console.log("MAPPING:", IX);
-
-  // Clear all data
-
-
-  const map = new Map(allData.map(r => [r.no, r])); // existing data keep;
-  let validCount=0;
-  for(let i=1;i<raw.length;i++){
-    const r=raw[i];
-    const rawSt=String(r[IX.status]||'').trim();
-    const status=normalizeStatus(rawSt); 
-    const unit=normalizeUnit(String(r[IX.unit]||'').trim()); 
-    const no=String(r[IX.no]||'').trim();
-    
-    console.log(`Row ${i}: no=${no}, status=${status}, unit=${unit}`);
-    
-    if(!no || status==='' || !unit){
-      console.log(`SKIP row ${i}: invalid no/status/unit`);
-      continue;
+  /* Find column index by partial name match */
+  function ci(names, fallback) {
+    if (!Array.isArray(names)) names = [names];
+    for (var n = 0; n < names.length; n++) {
+      if (!names[n]) continue;
+      var key = String(names[n]).toLowerCase();
+      for (var i = 0; i < hdr.length; i++) {
+        if (typeof hdr[i] === 'string' && hdr[i].indexOf(key) !== -1) return i;
+      }
     }
-    
-    const od=String(r[IX.od]||'').trim(), dt=parseD(od);
-    const qty=parseFloat(r[IX.qty])||0;
-    const key=no;  
+    return (fallback !== undefined) ? fallback : -1;
+  }
 
-    const yr  = extractYear(String(r[IX.year]||'').trim(), od);
-    const mo = dt ? String(dt.getMonth()+1) : '';
-    const day = dt ? String(dt.getDate()).padStart(2,'0') : '';
+  var IX = {
+    no:     ci(['ord no', 'order no'], 0),
+    item:   ci(['item'], 1),
+    desc:   ci(['item desc', 'item description'], 2),
+    od:     ci(['ord date', 'order date'], 4),
+    status: ci(['status'], -1),
+    unit:   ci(['unit'], -1),
+    qty:    ci(['order qty', 'qty'], 9),
+    period: ci(['period', 'month'], 16),
+    year:   ci(['year'], 20)
+  };
+  console.log('Column mapping:', IX);
 
-    if(map.has(key)){
-      const existing = map.get(key);
-      if(existing.status === status) existing.qty += qty;
+  /* Validate critical columns were found */
+  if (IX.status === -1) { toast('Could not find "Status" column in: ' + fname, 'er'); return; }
+  if (IX.unit === -1)   { toast('Could not find "Unit" column in: ' + fname, 'er'); return; }
+
+  /* Determine source type from filename */
+  var isComplete = fname.toLowerCase().indexOf('complete') !== -1;
+  var sourceData = isComplete ? completeData : pendingData;
+
+  /* Build lookup map from existing source data (deduplicate by order no) */
+  var map = {};
+  for (var si = 0; si < sourceData.length; si++) {
+    map[sourceData[si].no] = sourceData[si];
+  }
+
+  var validCount = 0;
+  for (var i = 1; i < raw.length; i++) {
+    var r = raw[i];
+    if (!r || r.length === 0) continue;
+
+    var rawSt = String(r[IX.status] || '').trim();
+    var status = normalizeStatus(rawSt);
+    var unit   = normalizeUnit(String(r[IX.unit] || '').trim());
+    var no     = String(r[IX.no] || '').trim();
+
+    if (!no || status === '' || !unit) continue;
+
+    var od  = String(r[IX.od] || '').trim();
+    var dt  = parseD(od);
+    var qty = parseFloat(r[IX.qty]) || 0;
+
+    /* Extract year from dedicated year column or order date */
+    var yr = extractYear(String(r[IX.year] || '').trim(), od);
+
+    /* Extract month from period column or order date */
+    var mo = extractMonth(String(r[IX.period] || '').trim(), od);
+
+    /* Extract day from parsed date */
+    var day = dt ? String(dt.getDate()).padStart(2, '0') : '';
+
+    if (map[no]) {
+      /* Duplicate order number — accumulate qty only if same status */
+      if (map[no].status === status) {
+        map[no].qty += qty;
+      }
     } else {
-      map.set(key,{
-        no, od, item:String(r[IX.item]||'').trim(), desc:String(r[IX.desc]||'').trim(),
-        unit, status, qty, yr, mo, day,
-      });
+      map[no] = {
+        no: no, od: od,
+        item: String(r[IX.item] || '').trim(),
+        desc: String(r[IX.desc] || '').trim(),
+        unit: unit, status: status, qty: qty,
+        yr: yr, mo: mo, day: day
+      };
       validCount++;
     }
   }
-  
-const finalData = [...map.values()];
 
-if(fname.includes('Complete')){
-  completeData = finalData;
-}else if(fname.includes('production-order')){
-  pendingData = finalData;
-}
+  /* Convert map back to array */
+  var finalData = [];
+  for (var key in map) { if (map.hasOwnProperty(key)) finalData.push(map[key]); }
 
-// Merge for other tabs if needed
-allData = [...completeData, ...pendingData];
-  console.log(`Processed: map.size=${map.size}, validCount=${validCount}, final allData=${allData.length}`);
+  /* Store into source bucket */
+  if (isComplete) {
+    completeData = finalData;
+  } else {
+    pendingData = finalData;
+  }
 
-  console.table(STATUSES.map(s => ({
-    status: s,
-    count: allData.filter(r=>r.status===s).length,
-    total_qty: allData.filter(r=>r.status===s).reduce((sum,r)=>sum+r.qty,0)
-  })));
+  /* Merge for dashboard views */
+  allData = completeData.concat(pendingData);
 
-  const btnId = fname.includes('production-order') ? 'btnPend' : 'btnComp';
-  const btnText = fname.includes('production-order') ? '✅ Pending Orders Loaded' : '✅ Complete Orders Loaded';
-  document.getElementById(btnId).textContent = btnText;
-  document.getElementById(btnId).classList.add('loaded');
+  console.log('Parsed:', validCount, 'valid | Merged allData:', allData.length);
+  console.table(STATUSES.map(function(s) {
+    var subset = allData.filter(function(r) { return r.status === s; });
+    return { status: s, count: subset.length, total_qty: subset.reduce(function(sum, r) { return sum + r.qty; }, 0) };
+  }));
 
-  const totalQty = allData.reduce((s,r)=>s+r.qty,0);
-  toast(`${allData.length.toLocaleString()} orders | ${totalQty.toLocaleString()} Qty from "${fname}"`,'ok');
-  
-  if(allData.length===0) toast('⚠️ No valid data parsed from '+fname+'. Check console.','er');
-  
+  /* Update upload button appearance */
+  var btnId = isComplete ? 'btnComp' : 'btnPend';
+  var btnEl = document.getElementById(btnId);
+  if (btnEl) {
+    btnEl.textContent = isComplete ? '✅ Complete Orders Loaded' : '✅ Pending Orders Loaded';
+    btnEl.classList.add('loaded');
+  }
+
+  var totalQty = allData.reduce(function(s, r) { return s + r.qty; }, 0);
+  toast(allData.length.toLocaleString() + ' orders | ' + totalQty.toLocaleString() + ' Qty from "' + fname + '"', 'ok');
+
+  if (allData.length === 0) {
+    toast('⚠ No valid data parsed from ' + fname + '. Check console (F12).', 'er');
+  }
+
   tryRender();
 }
 
-/* -- HELPERS -- */
-function normalizeUnit(raw){
-  if(!raw) return '';
+/* ===== NORMALIZATION HELPERS ===== */
+function normalizeUnit(raw) {
+  if (!raw) return '';
   raw = raw.toLowerCase().trim();
-  if(raw.includes('die casting division')) return 'DCD';
-  if(raw.includes('die cast')) return 'DCD';
-  if(raw.includes('imd')) return 'IMD';
-  if(raw.includes('trd')) return 'TRD';
-  const m=raw.match(/\(([^)]+)\)/);
-  return m ? m[1].trim().toUpperCase() : raw.trim().slice(0,3).toUpperCase();
-}
-function normalizeStatus(raw){
-  raw = raw.trim();
-  const s = raw.toLowerCase();
-  if(s.includes('progress')) return 'In Progress';
-  if(s.includes('complet')) return 'Completed';
-  if(s.includes('close short') || s === 'pending') return 'Close Shorted';
-  if(s.includes('cancel')) return 'Cancelled';
-  if(s.includes('unreleas')) return 'Unreleased';
-  return raw || '';
-}
-function extractYear(yrRaw,od){
-  if(/^\d{6}$/.test(yrRaw)) return yrRaw.slice(0,4); // "202526" ? "2025"
-  if(/^\d{4}$/.test(yrRaw)) return yrRaw;
-  const dt=parseD(od); return dt?String(dt.getFullYear()):'';
-}
-function extractMonth(perRaw,od){
-  if(!perRaw){ const dt=parseD(od); return dt?String(dt.getMonth()+1):''; }
-  const n=parseInt(perRaw); if(!isNaN(n)&&n>=1&&n<=12) return String(n);
-  const idx=MABB.findIndex(m=>m.toLowerCase()===perRaw.slice(0,3).toLowerCase());
-  if(idx>=0) return String(idx+1);
-  const dt=parseD(od); return dt?String(dt.getMonth()+1):'';
-}
-function parseD(s){
-  if(!s) return null;
-  const m=String(s).match(/^(\d{1,2})-([A-Za-z]{3})-(\d{2,4})$/);
-  if(m){
-    const mn={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
-    const mo=mn[m[2].toLowerCase()]; let yr=parseInt(m[3]); if(yr<100) yr+=2000;
-    if(mo!==undefined) return new Date(yr,mo,parseInt(m[1]));
-  }
-  const m2=String(s).match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})$/);
-  if(m2) return new Date(parseInt(m2[3]),parseInt(m2[2])-1,parseInt(m2[1]));
-  const d=new Date(s); return isNaN(d)?null:d;
+  if (raw.indexOf('die casting division') !== -1) return 'DCD';
+  if (raw.indexOf('die cast') !== -1) return 'DCD';
+  if (raw.indexOf('imd') !== -1) return 'IMD';
+  if (raw.indexOf('trd') !== -1) return 'TRD';
+  var m = raw.match(/\(([^)]+)\)/);
+  if (m) return m[1].trim().toUpperCase();
+  return raw.slice(0, 3).toUpperCase();
 }
 
-/* ---------- RENDER TRIGGER ---------- */
-function tryRender(){
-  document.getElementById('pg0-upload').style.display='none';
-  document.getElementById('pg0-body').style.display='block';
-  document.getElementById('tsLbl').textContent=new Date().toLocaleString('en-IN',{
-    day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'
+function normalizeStatus(raw) {
+  if (!raw) return '';
+  var s = raw.trim().toLowerCase();
+  if (s.indexOf('progress') !== -1) return 'In Progress';
+  if (s.indexOf('complet') !== -1) return 'Completed';
+  if (s.indexOf('close short') !== -1 || s === 'pending') return 'Close Shorted';
+  if (s.indexOf('cancel') !== -1) return 'Cancelled';
+  if (s.indexOf('unreleas') !== -1) return 'Unreleased';
+  return raw.trim() || '';
+}
+
+function extractYear(yrRaw, od) {
+  if (!yrRaw) { var d1 = parseD(od); return d1 ? String(d1.getFullYear()) : ''; }
+  yrRaw = yrRaw.trim();
+  /* Handle "202526" style period codes — take first 4 digits */
+  if (/^\d{5,6}$/.test(yrRaw)) return yrRaw.slice(0, 4);
+  if (/^\d{4}$/.test(yrRaw)) return yrRaw;
+  var d2 = parseD(od);
+  return d2 ? String(d2.getFullYear()) : '';
+}
+
+function extractMonth(perRaw, od) {
+  if (!perRaw) { var d1 = parseD(od); return d1 ? String(d1.getMonth() + 1) : ''; }
+  perRaw = perRaw.trim();
+  /* Try numeric month */
+  var n = parseInt(perRaw, 10);
+  if (!isNaN(n) && n >= 1 && n <= 12) return String(n);
+  /* Try 3-letter month abbreviation */
+  var idx = MABB.findIndex(function(m) { return perRaw.slice(0, 3).toLowerCase() === m.toLowerCase(); });
+  if (idx >= 0) return String(idx + 1);
+  /* Try full month name */
+  var fidx = MFULL.findIndex(function(m) { return perRaw.toLowerCase() === m.toLowerCase(); });
+  if (fidx >= 0) return String(fidx + 1);
+  /* Handle period codes like "202526" — extract month portion */
+  if (/^\d{5,6}$/.test(perRaw)) {
+    /* e.g., "202526" → month "02" (digits 5-6), "202512" → "12" */
+    if (perRaw.length >= 6) {
+      var mPart = perRaw.slice(4, 6);
+      var mNum = parseInt(mPart, 10);
+      if (mNum >= 1 && mNum <= 12) return String(mNum);
+    }
+  }
+  var d2 = parseD(od);
+  return d2 ? String(d2.getMonth() + 1) : '';
+}
+
+function parseD(s) {
+  if (!s) return null;
+  s = String(s).trim();
+  /* DD-MMM-YY or DD-MMM-YYYY */
+  var m = s.match(/^(\d{1,2})-([A-Za-z]{3})-(\d{2,4})$/);
+  if (m) {
+    var mn = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+    var mo = mn[m[2].toLowerCase()];
+    var yr = parseInt(m[3], 10);
+    if (yr < 100) yr += 2000;
+    if (mo !== undefined) return new Date(yr, mo, parseInt(m[1], 10));
+  }
+  /* DD/MM/YYYY or DD.MM.YYYY */
+  var m2 = s.match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})$/);
+  if (m2) return new Date(parseInt(m2[3], 10), parseInt(m2[2], 10) - 1, parseInt(m2[1], 10));
+  /* YYYY-MM-DD */
+  var m3 = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (m3) return new Date(parseInt(m3[1], 10), parseInt(m3[2], 10) - 1, parseInt(m3[3], 10));
+  /* Generic Date parse */
+  var d = new Date(s);
+  return isNaN(d.getTime()) ? null : d;
+}
+
+/* ===== RENDER TRIGGER ===== */
+function tryRender() {
+  document.getElementById('pg0-upload').style.display = 'none';
+  document.getElementById('pg0-body').style.display = 'block';
+  document.getElementById('tsLbl').textContent = new Date().toLocaleString('en-IN', {
+    day:'2-digit', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'
   });
   populateFilters();
   renderOverview();
@@ -585,123 +599,140 @@ function tryRender(){
   renderChartsTab();
 }
 
-async function autoLoad(){
-  try{
-    toast('Auto-loading Excel files...', 'in');
-    
-    // Load Complete order.xlsx
-    const compData = await fetchXLSX('Complete order.xlsx');
-   if(compData && compData.wb){
-  parseFile(compData.wb, 'Complete order.xlsx', 'complete');
-}
-    
-    // Load production-order.xlsx
-    const pendData = await fetchXLSX('production-order.xlsx');
-    if(pendData && pendData.wb){
-  parseFile(pendData.wb, 'production-order.xlsx', 'pending');
-}
-    
-    toast('✅ Auto-load complete! Dashboard ready.', 'ok');
-    tryRender();
-    
-  }catch(ex){
-    toast('❌ Auto-load failed. Use manual upload.', 'er');
+/* ===== AUTO-LOAD ===== */
+function autoLoad() {
+  toast('Auto-loading Excel files...', 'in');
+  var p1 = fetchXLSX('Complete order.xlsx');
+  var p2 = fetchXLSX('production-order.xlsx');
+
+  Promise.allSettled([p1, p2]).then(function(results) {
+    var loadedAny = false;
+    results.forEach(function(res) {
+      if (res.status === 'fulfilled' && res.value && res.value.wb) {
+        parseFile(res.value.wb, res.value.filename);
+        loadedAny = true;
+      } else if (res.status === 'rejected') {
+        console.warn('File not found:', res.reason);
+      }
+    });
+
+    if (loadedAny) {
+      toast('✅ Auto-load complete! Dashboard ready.', 'ok');
+    } else {
+      toast('❌ Auto-load failed. Use manual upload buttons.', 'er');
+      document.getElementById('pg0-upload').style.display = 'block';
+      document.getElementById('pg0-body').style.display = 'none';
+    }
+  }).catch(function(ex) {
+    toast('❌ Auto-load failed. Use manual upload buttons.', 'er');
     console.error(ex);
-    document.getElementById('pg0-upload').style.display = 'block'; // Fallback
-  }
-}
-
-function fetchXLSX(filename){
-  return new Promise((resolve, reject) => {
-    fetch(filename)
-      .then(r => {
-        if(!r.ok) throw new Error(`File not found: ${filename}`);
-        return r.arrayBuffer();
-      })
-      .then(ab => {
-        const wb = XLSX.read(ab, {type:'array'});
-        resolve({wb, filename});
-      })
-      .catch(reject);
+    document.getElementById('pg0-upload').style.display = 'block';
+    document.getElementById('pg0-body').style.display = 'none';
   });
 }
 
-/* ---------- POPULATE FILTERS ---------- */
-function populateFilters(){
-  const units=['DCD','IMD','TRD'].filter(u=>allData.some(r=>r.unit===u)).sort();
-  const years=uniq(allData.map(r=>r.yr).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  const months=uniq(allData.map(r=>r.mo).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  const days=uniq(allData.map(r=>r.day).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-
-  const uO='<option value="all">All Units</option>'+units.map(u=>`<option value="${u}">${u}</option>`).join('');
-  const yO='<option value="all">All Years</option>'+years.map(y=>`<option value="${y}">${y}</option>`).join('');
-  const mO='<option value="all">All Months</option>'+months.map(m=>`<option value="${m}">${MABB[(+m)-1]||m}</option>`).join('');
-  const dO='<option value="all">All Days</option>'+days.map(d=>`<option value="${d}">Day ${d}</option>`).join('');
-
-  ['f0Unit','f3Unit','f4Unit'].forEach(id=>{ const el=document.getElementById(id); if(el) el.innerHTML=uO; });
-  ['f0Year','f3Year','f4Year'].forEach(id=>{ const el=document.getElementById(id); if(el) el.innerHTML=yO; });
-  ['f0Month','f3Month'].forEach(id=>{ const el=document.getElementById(id); if(el) el.innerHTML=mO; });
-  const f0d=document.getElementById('f0Day'); if(f0d) f0d.innerHTML=dO;
-}
-
-function getFilteredOverview(){
-  const u=val('f0Unit'), y=val('f0Year'), m=val('f0Month'), d=val('f0Day');
-
-  return completeData.filter(r =>
-    (u==='all'||r.unit===u) &&
-    (y==='all'||r.yr===y) &&
-    (m==='all'||r.mo===m) &&
-    (d==='all'||r.day===d)
-  );
-}
-
-function getFiltered(uId,yId,mId,sId){
-  const u=uId?val(uId):'all', y=yId?val(yId):'all';
-  const m=mId?val(mId):'all', s=sId?val(sId):'all';
-  return allData.filter(r=>{
-    return(u==='all'||r.unit===u)&&(y==='all'||r.yr===y)
-          &&(m==='all'||r.mo===m)&&(s==='all'||r.status===s);
+function fetchXLSX(filename) {
+  return fetch(filename).then(function(r) {
+    if (!r.ok) throw new Error('File not found: ' + filename);
+    return r.arrayBuffer();
+  }).then(function(ab) {
+    var wb = XLSX.read(ab, {type:'array'});
+    return {wb: wb, filename: filename};
   });
 }
-function val(id){ const el=document.getElementById(id); return el?el.value:'all'; }
 
-/* ---------- TAB 1 — OVERVIEW ---------- */
-function renderOverview(){
-  const d=getFilteredOverview(), total=d.length;
-const byS=s=>d.filter(r=>r.status===s).length;
-  const bySQ=s=>d.filter(r=>r.status===s).reduce((s,r)=>s+r.qty,0);
-const units=uniq(d.map(r=>r.unit)).map(u=>u==='DCD'?'DCD':u==='IMD'?'IMD':u==='TRD'?'TRD':u).sort();
+/* ===== POPULATE FILTERS ===== */
+function populateFilters() {
+  var units  = uniq(allData.map(function(r) { return r.unit; }).filter(Boolean)).sort();
+  var years  = uniq(allData.map(function(r) { return r.yr; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
+  var months = uniq(allData.map(function(r) { return r.mo; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
+  var days   = uniq(allData.map(function(r) { return r.day; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
 
-  // KPIs — Qty based
-  document.getElementById('kpiRow').innerHTML=[
-{cls:'total',label:'Total Orders', val:total, sub:`${total.toLocaleString()} orders`},
-    {cls:'pend', label:'Close Shorted', val:byS('Close Shorted'), sub:`${byS('Close Shorted').toLocaleString()} orders`},
-    {cls:'cncl', label:'Cancelled', val:byS('Cancelled'), sub:`${byS('Cancelled').toLocaleString()} orders`},
-    {cls:'unrl', label:'Unreleased', val:byS('Unreleased'), sub:`${byS('Unreleased').toLocaleString()} orders`},
-    {cls:'prog', label:'In Progress Orders', val:byS('In Progress'), sub:`${byS('In Progress').toLocaleString()} orders`},
-    {cls:'comp', label:'Completed Orders', val:byS('Completed'), sub:`${byS('Completed').toLocaleString()} orders`},
-  ].map(k=>`<div class="kpi ${k.cls}"><div class="kl">${k.label}</div><div class="kv">${k.val.toLocaleString()}</div><div class="ks">${k.sub}</div></div>`).join('');
+  var uO = '<option value="all">All Units</option>' + units.map(function(u) { return '<option value="' + u + '">' + u + '</option>'; }).join('');
+  var yO = '<option value="all">All Years</option>' + years.map(function(y) { return '<option value="' + y + '">' + y + '</option>'; }).join('');
+  var mO = '<option value="all">All Months</option>' + months.map(function(m) { return '<option value="' + m + '">' + (MABB[(+m) - 1] || m) + '</option>'; }).join('');
+  var dO = '<option value="all">All Days</option>' + days.map(function(d) { return '<option value="' + d + '">Day ' + d + '</option>'; }).join('');
 
-  // Unit summaries — counts Comp/InProg
-  document.getElementById('unitBoxes').innerHTML=units.map(u=>{
-    const cls=u, ud=d.filter(r=>r.unit===u);
-    const comp = ud.filter(r=>r.status==='Completed').length;
-    const prog = ud.filter(r=>r.status==='In Progress').length;
-    return `<div class="ubox ubox-${cls}">
-      <div class="uname">${u}</div>
-      <div class="ustats">
-        <div class="ustat prog"><div class="uv">${prog}</div><div class="ul">In Progress</div></div>
-        <div class="ustat comp"><div class="uv">${comp}</div><div class="ul">Completed</div></div>
-      </div>
-    </div>`;
+  ['f0Unit', 'f3Unit', 'f4Unit'].forEach(function(id) {
+    var el = document.getElementById(id); if (el) el.innerHTML = uO;
+  });
+  ['f0Year', 'f3Year', 'f4Year'].forEach(function(id) {
+    var el = document.getElementById(id); if (el) el.innerHTML = yO;
+  });
+  ['f0Month', 'f3Month'].forEach(function(id) {
+    var el = document.getElementById(id); if (el) el.innerHTML = mO;
+  });
+  var f0d = document.getElementById('f0Day'); if (f0d) f0d.innerHTML = dO;
+}
+
+/* ===== FILTER HELPERS ===== */
+function gv(id) { var el = document.getElementById(id); return el ? el.value : 'all'; }
+
+/* Overview filters from completeData only */
+function getFilteredOverview() {
+  var u = gv('f0Unit'), y = gv('f0Year'), m = gv('f0Month'), d = gv('f0Day');
+  return completeData.filter(function(r) {
+    return (u === 'all' || r.unit === u) &&
+           (y === 'all' || r.yr === y) &&
+           (m === 'all' || r.mo === m) &&
+           (d === 'all' || r.day === d);
+  });
+}
+
+/* Generic filter for allData (Details + Charts tabs) */
+function getFilteredAll(uId, yId, mId, sId) {
+  var u = uId ? gv(uId) : 'all';
+  var y = yId ? gv(yId) : 'all';
+  var m = mId ? gv(mId) : 'all';
+  var s = sId ? gv(sId) : 'all';
+  return allData.filter(function(r) {
+    return (u === 'all' || r.unit === u) &&
+           (y === 'all' || r.yr === y) &&
+           (m === 'all' || r.mo === m) &&
+           (s === 'all' || r.status === s);
+  });
+}
+
+/* ===== TAB 1 — OVERVIEW ===== */
+function renderOverview() {
+  var d = getFilteredOverview();
+  var total = d.length;
+
+  function byS(s) { return d.filter(function(r) { return r.status === s; }).length; }
+
+  var units = uniq(d.map(function(r) { return r.unit; })).sort();
+
+  /* KPIs */
+  document.getElementById('kpiRow').innerHTML = [
+    {cls:'total', label:'Total Orders',     val:total,                  sub:total.toLocaleString() + ' orders'},
+    {cls:'pend',  label:'Close Shorted',    val:byS('Close Shorted'),   sub:byS('Close Shorted').toLocaleString() + ' orders'},
+    {cls:'cncl',  label:'Cancelled',        val:byS('Cancelled'),       sub:byS('Cancelled').toLocaleString() + ' orders'},
+    {cls:'unrl',  label:'Unreleased',       val:byS('Unreleased'),      sub:byS('Unreleased').toLocaleString() + ' orders'},
+    {cls:'prog',  label:'In Progress',      val:byS('In Progress'),     sub:byS('In Progress').toLocaleString() + ' orders'},
+    {cls:'comp',  label:'Completed',        val:byS('Completed'),       sub:byS('Completed').toLocaleString() + ' orders'}
+  ].map(function(k) {
+    return '<div class="kpi ' + k.cls + '"><div class="kl">' + k.label + '</div><div class="kv">' + k.val.toLocaleString() + '</div><div class="ks">' + k.sub + '</div></div>';
   }).join('');
 
-  // Status Distribution Donut
-  killChart('cStatusDonut');
-  CH['cStatusDonut'] = new Chart(document.getElementById('cStatusDonut'), {
+  /* Unit summary boxes */
+  document.getElementById('unitBoxes').innerHTML = units.map(function(u) {
+    var ud = d.filter(function(r) { return r.unit === u; });
+    var comp = ud.filter(function(r) { return r.status === 'Completed'; }).length;
+    var prog = ud.filter(function(r) { return r.status === 'In Progress'; }).length;
+    return '<div class="ubox ubox-' + u + '">' +
+      '<div class="uname">' + u + '</div>' +
+      '<div class="ustats">' +
+        '<div class="ustat prog"><div class="uv">' + prog + '</div><div class="ul">In Progress</div></div>' +
+        '<div class="ustat comp"><div class="uv">' + comp + '</div><div class="ul">Completed</div></div>' +
+      '</div></div>';
+  }).join('');
+
+  /* Status Distribution Donut */
+  killChart('cOvDonut');
+  CH['cOvDonut'] = new Chart(document.getElementById('cOvDonut'), {
     type: 'doughnut',
     data: {
-      labels: ['In Progress','Completed'],
+      labels: ['In Progress', 'Completed'],
       datasets: [{
         data: [byS('In Progress'), byS('Completed')],
         backgroundColor: [SC['In Progress'].bg, SC['Completed'].bg],
@@ -709,329 +740,319 @@ const units=uniq(d.map(r=>r.unit)).map(u=>u==='DCD'?'DCD':u==='IMD'?'IMD':u==='T
         borderWidth: 2
       }]
     },
-    options: {responsive: true, plugins: {legend: {position: 'bottom'}}}
+    options: {responsive: true, plugins: {legend: {position: 'bottom', labels: {font: {size: 11}}}}}
   });
 
-  // Unit-wise Status column bar: Pending/InProg/Comp by DCD/IMD/TRD
-  killChart('cUnitStatus');
-  const unitStatus = ['Close Shorted', 'In Progress', 'Completed'];
-  CH['cUnitStatus'] = new Chart(document.getElementById('cUnitStatus'), {
+  /* Unit Status grouped bar */
+  var unitStatuses = ['Close Shorted', 'In Progress', 'Completed'];
+  killChart('cOvUnitStatus');
+  CH['cOvUnitStatus'] = new Chart(document.getElementById('cOvUnitStatus'), {
     type: 'bar',
     data: {
       labels: units,
-      datasets: unitStatus.map(status => ({
-        label: status,
-        data: units.map(u => d.filter(r => r.unit === u && r.status === status).length),
-        backgroundColor: SC[status].bg,
-        borderColor: SC[status].bd,
-        borderWidth: 2
-      }))
+      datasets: unitStatuses.map(function(status) {
+        return {
+          label: status,
+          data: units.map(function(u) { return d.filter(function(r) { return r.unit === u && r.status === status; }).length; }),
+          backgroundColor: SC[status].bg,
+          borderColor: SC[status].bd,
+          borderWidth: 2
+        };
+      })
     },
-    options: {
-      responsive: true,
-      plugins: { legend: { position: 'top' } },
-      scales: {
-        x: { stacked: false },
-        y: { beginAtZero: true }
-      }
-    }
-  });
-  
-  // Unit Bar (updated colors)
-  killChart('cUnitBar');
-  CH['cUnitBar']=new Chart(document.getElementById('cUnitBar'),{
-    type:'bar',
-    data:{labels:units,datasets:[{label:'Order Count',
-      data:units.map(u=>d.filter(r=>r.unit===u).length),
-      backgroundColor:units.map(u=>UC[u].bd || '#9ca3af'),
-      borderWidth:1,borderRadius:4
-    }]},
-    options:bOpts()
+    options: {responsive: true, plugins: {legend: {position: 'top', labels: {font: {size: 11}}}}, scales: {x: {stacked: false}, y: {beginAtZero: true, ticks: {callback: function(v) { return v.toLocaleString(); }}}}}
   });
 
-  // Year Bar
-  const yrs=uniq(d.map(r=>r.yr).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  killChart('cYearBar');
-  CH['cYearBar']=new Chart(document.getElementById('cYearBar'),{
-    type:'bar',
-    data:{labels:yrs,datasets:[{label:'Order Count',
-      data:yrs.map(y=>d.filter(r=>r.yr===y).length),
-      backgroundColor:SC['Completed'].bg,borderWidth:1,borderRadius:4
-    }]},
-    options:bOpts()
+  /* Unit Bar */
+  killChart('cOvUnitBar');
+  CH['cOvUnitBar'] = new Chart(document.getElementById('cOvUnitBar'), {
+    type: 'bar',
+    data: {
+      labels: units,
+      datasets: [{
+        label: 'Order Count',
+        data: units.map(function(u) { return d.filter(function(r) { return r.unit === u; }).length; }),
+        backgroundColor: units.map(function(u) { return (UC[u] && UC[u].bd) || '#9ca3af'; }),
+        borderWidth: 1, borderRadius: 4
+      }]
+    },
+    options: bOpts()
   });
 
-  // Month Bar
-  const mkeys=sortedMKeys(d);
-  killChart('cMonthBar');
-  CH['cMonthBar']=new Chart(document.getElementById('cMonthBar'),{
-    type:'bar',
-    data:{labels:mkeys.map(mkLabel),datasets:[{label:'Order Count',
-      data:mkeys.map(([mo,yr])=>d.filter(r=>r.mo===mo&&r.yr===yr).length),
-      backgroundColor:SC['Completed'].bg,borderWidth:1,borderRadius:4
-    }]},
-    options:bOpts(true)
+  /* Year Bar */
+  var yrs = uniq(d.map(function(r) { return r.yr; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
+  killChart('cOvYearBar');
+  CH['cOvYearBar'] = new Chart(document.getElementById('cOvYearBar'), {
+    type: 'bar',
+    data: {
+      labels: yrs,
+      datasets: [{
+        label: 'Order Count',
+        data: yrs.map(function(y) { return d.filter(function(r) { return r.yr === y; }).length; }),
+        backgroundColor: SC['Completed'].bg, borderWidth: 1, borderRadius: 4
+      }]
+    },
+    options: bOpts()
   });
 
-  // Day Bar
-  const dys=uniq(d.map(r=>r.day).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  killChart('cDayBar');
-  CH['cDayBar']=new Chart(document.getElementById('cDayBar'),{
-    type:'bar',
-    data:{labels:dys.map(dd=>`Day ${dd}`),datasets:[{label:'Order Count',
-      data:dys.map(dd=>d.filter(r=>r.day===dd).length),
-      backgroundColor:SC['Completed'].bg,borderWidth:1,borderRadius:4
-    }]},
-    options:bOpts(true)
-  });
-}
-
-/* ---------- TAB 2 — YEAR-WISE ---------- */
-function renderYearTab(){
-  const d=getFiltered('f1Unit');
-  const years=uniq(allData.map(r=>r.yr).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  const units=uniq(allData.map(r=>r.unit)).sort();
-
-  killChart('cYearGroup');
-  CH['cYearGroup']=new Chart(document.getElementById('cYearGroup'),{
-    type:'bar',
-    data:{labels:years,datasets:STATUSES.map(s=>({
-      label:s, data:years.map(y=>d.filter(r=>r.yr===y&&r.status===s).length),
-      backgroundColor:SC[s].bg, borderColor:SC[s].bd, borderWidth:1, borderRadius:3,
-    }))},
-    options:bOpts()
+  /* Month Bar */
+  var mkeys = sortedMKeys(d);
+  killChart('cOvMonthBar');
+  CH['cOvMonthBar'] = new Chart(document.getElementById('cOvMonthBar'), {
+    type: 'bar',
+    data: {
+      labels: mkeys.map(mkLabel),
+      datasets: [{
+        label: 'Order Count',
+        data: mkeys.map(function(k) { var parts = k.split('|'); return d.filter(function(r) { return r.mo === parts[0] && r.yr === parts[1]; }).length; }),
+        backgroundColor: SC['Completed'].bg, borderWidth: 1, borderRadius: 4
+      }]
+    },
+    options: bOpts(true)
   });
 
-  killChart('cYearLine');
-  CH['cYearLine']=new Chart(document.getElementById('cYearLine'),{
-    type:'line',
-    data:{labels:years,datasets:STATUSES.map(s=>({
-      label:s, data:years.map(y=>d.filter(r=>r.yr===y&&r.status===s).length),
-      borderColor:SC[s].bd, backgroundColor:SC[s].lite,
-      borderWidth:2.2, pointRadius:5, pointHoverRadius:7, fill:false, tension:0.35,
-    }))},
-    options:bOpts()
-  });
-
-  const uColors=['#1a6fc4','#1e9e57','#d97706','#7c3aed','#db2777','#0891b2'];
-  killChart('cYearUnit');
-  CH['cYearUnit']=new Chart(document.getElementById('cYearUnit'),{
-    type:'bar',
-    data:{labels:years,datasets:units.map((u,i)=>({
-      label:u, data:years.map(y=>d.filter(r=>r.unit===u&&r.yr===y).length),
-      backgroundColor:uColors[i%uColors.length]+'cc',
-      borderColor:uColors[i%uColors.length], borderWidth:1, borderRadius:3,
-    }))},
-    options:bOpts()
+  /* Day Bar */
+  var dys = uniq(d.map(function(r) { return r.day; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
+  killChart('cOvDayBar');
+  CH['cOvDayBar'] = new Chart(document.getElementById('cOvDayBar'), {
+    type: 'bar',
+    data: {
+      labels: dys.map(function(dd) { return 'Day ' + dd; }),
+      datasets: [{
+        label: 'Order Count',
+        data: dys.map(function(dd) { return d.filter(function(r) { return r.day === dd; }).length; }),
+        backgroundColor: SC['Completed'].bg, borderWidth: 1, borderRadius: 4
+      }]
+    },
+    options: bOpts(true)
   });
 }
 
-/* ---------- TAB 3 — MONTH-WISE ---------- */
-function renderMonthTab(){
-  const d=getFiltered('f2Unit','f2Year');
-  const mkeys=sortedMKeys(d);
-
-  // MoM strip
-  document.getElementById('momStrip').innerHTML=mkeys.slice(-9).map(k=>{
-    const[mo,yr]=k.split('|');
-    const kd=d.filter(r=>r.mo===mo&&r.yr===yr);
-    return `<div class="mc">
-      <div class="mm">${mkLabel(k)}</div>
-      <div class="mvals">
-        <div class="mval pend"><div class="mv">${kd.filter(r=>r.status==='Close Shorted').length}</div><div class="ml">CS</div></div>
-        <div class="mval prog"><div class="mv">${kd.filter(r=>r.status==='In Progress').length}</div><div class="ml">Prog</div></div>
-        <div class="mval comp"><div class="mv">${kd.filter(r=>r.status==='Completed').length}</div><div class="ml">Done</div></div>
-      </div>
-    </div>`;
-  }).join('');
-
-  killChart('cMonthBar');
-  CH['cMonthBar']=new Chart(document.getElementById('cMonthBar'),{
-    type:'bar',
-    data:{labels:mkeys.map(mkLabel),datasets:STATUSES.map(s=>({
-      label:s,
-      data:mkeys.map(k=>{const[mo,yr]=k.split('|');return d.filter(r=>r.status===s&&r.mo===mo&&r.yr===yr).length;}),
-      backgroundColor:SC[s].bg, borderColor:SC[s].bd, borderWidth:1, borderRadius:3,
-    }))},
-    options:bOpts(true)
-  });
-
-  killChart('cMonthLine');
-  CH['cMonthLine']=new Chart(document.getElementById('cMonthLine'),{
-    type:'line',
-    data:{labels:mkeys.map(mkLabel),datasets:STATUSES.map(s=>({
-      label:s,
-      data:mkeys.map(k=>{const[mo,yr]=k.split('|');return d.filter(r=>r.status===s&&r.mo===mo&&r.yr===yr).length;}),
-      borderColor:SC[s].bd, backgroundColor:SC[s].lite,
-      borderWidth:2.2, pointRadius:4, pointHoverRadius:6, fill:false, tension:0.35,
-    }))},
-    options:bOpts(true)
-  });
-}
-
-/* ---------- TAB 4 — DETAILS ---------- */
-function renderDetails(){
-  detailData=getFiltered('f3Unit','f3Year','f3Month','f3Status')
-    .sort((a,b)=>a.status.localeCompare(b.status)||a.unit.localeCompare(b.unit)||a.no.localeCompare(b.no));
-  detailPage=1;
-  const sv=val('f3Status');
-  document.getElementById('detailTitle').textContent=
-    `${detailData.length.toLocaleString()} Orders — ${sv==='all'?'All Statuses':sv}`;
+/* ===== TAB 2 — DETAILS ===== */
+function renderDetails() {
+  detailData = getFilteredAll('f3Unit', 'f3Year', 'f3Month', 'f3Status')
+    .sort(function(a, b) {
+      return a.status.localeCompare(b.status) || a.unit.localeCompare(b.unit) || a.no.localeCompare(b.no);
+    });
+  detailPage = 1;
+  var sv = gv('f3Status');
+  document.getElementById('detailTitle').textContent =
+    detailData.length.toLocaleString() + ' Orders — ' + (sv === 'all' ? 'All Statuses' : sv);
   drawDetailTable();
 }
 
-function drawDetailTable(){
-  const start=(detailPage-1)*PAGE;
-  const rows=detailData.slice(start,start+PAGE);
-  const tb=document.getElementById('detailTB');
-const scls={'Close Shorted':'pend','Cancelled':'cncl','Unreleased':'unrl','In Progress':'prog','Completed':'comp'};
+function drawDetailTable() {
+  var start = (detailPage - 1) * PAGE_SIZE;
+  var rows  = detailData.slice(start, start + PAGE_SIZE);
+  var tb    = document.getElementById('detailTB');
+  var scls  = {'Close Shorted':'pend', 'Cancelled':'cncl', 'Unreleased':'unrl', 'In Progress':'prog', 'Completed':'comp'};
 
-  if(!rows.length){
-    tb.innerHTML=`<tr><td colspan="10"><div class="empty"><div class="ei">??</div><p>No records found.</p></div></td></tr>`;
-    document.getElementById('detailTF').innerHTML='';
+  if (!rows.length) {
+    tb.innerHTML = '<tr><td colspan="10"><div class="empty"><div class="ei">?</div><p>No records found.</p></div></td></tr>';
+    document.getElementById('detailTF').innerHTML = '';
   } else {
-    tb.innerHTML=rows.map((r,i)=>`<tr>
-      <td style="color:var(--dim);font-size:11px">${start+i+1}</td>
-      <td style="font-weight:700">${r.no}</td>
-      <td style="white-space:nowrap">${r.od}</td>
-      <td>${r.item}</td>
-      <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${r.desc}">${r.desc}</td>
-      <td style="font-weight:700">${r.unit}</td>
-      <td>${r.yr||'—'}</td>
-      <td>${r.mo?MABB[(+r.mo)-1]:'—'}</td>
-      <td><span class="badge ${scls[r.status]||''}">${r.status}</span></td>
-      <td class="nr">${r.qty.toLocaleString()}</td>
-    </tr>`).join('');
+    tb.innerHTML = rows.map(function(r, i) {
+      return '<tr>' +
+        '<td style="color:var(--dim);font-size:11px">' + (start + i + 1) + '</td>' +
+        '<td style="font-weight:700">' + esc(r.no) + '</td>' +
+        '<td style="white-space:nowrap">' + esc(r.od) + '</td>' +
+        '<td>' + esc(r.item) + '</td>' +
+        '<td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="' + escAttr(r.desc) + '">' + esc(r.desc) + '</td>' +
+        '<td style="font-weight:700">' + esc(r.unit) + '</td>' +
+        '<td>' + (r.yr || '—') + '</td>' +
+        '<td>' + (r.mo ? (MABB[(+r.mo) - 1] || r.mo) : '—') + '</td>' +
+        '<td><span class="badge ' + (scls[r.status] || '') + '">' + esc(r.status) + '</span></td>' +
+        '<td class="nr">' + r.qty.toLocaleString() + '</td>' +
+      '</tr>';
+    }).join('');
 
-    const totQty=detailData.reduce((s,r)=>s+r.qty,0);
-    document.getElementById('detailTF').innerHTML=`
-      <tr>
-        <td colspan="9">${detailData.length.toLocaleString()} records total</td>
-        <td class="nr">${totQty.toLocaleString()}</td>
-      </tr>`;
+    var totQty = detailData.reduce(function(s, r) { return s + r.qty; }, 0);
+    document.getElementById('detailTF').innerHTML =
+      '<tr><td colspan="9">' + detailData.length.toLocaleString() + ' records total</td><td class="nr">' + totQty.toLocaleString() + '</td></tr>';
   }
-  pgr('detailPgr',detailData.length,detailPage,p=>{detailPage=p;drawDetailTable();});
+  pgr('detailPgr', detailData.length, detailPage, function(p) { detailPage = p; drawDetailTable(); });
 }
 
-/* ---------- TAB 5 — CHARTS ---------- */
-function renderChartsTab(){
-  const d=getFiltered('f4Unit','f4Year');
-  const units=uniq(allData.map(r=>r.unit)).sort();
-  const years=uniq(allData.map(r=>r.yr).filter(Boolean)).sort((a,b)=>(+a)-(+b));
-  const mkeys=sortedMKeys(d);
-  const total=d.length;
+/* ===== TAB 3 — CHARTS ===== */
+function renderChartsTab() {
+  var d = getFilteredAll('f4Unit', 'f4Year');
+  var units = uniq(allData.map(function(r) { return r.unit; })).sort();
+  var years = uniq(allData.map(function(r) { return r.yr; }).filter(Boolean)).sort(function(a, b) { return (+a) - (+b); });
+  var mkeys = sortedMKeys(d);
+  var total = d.length;
 
+  /* Overall Status Donut */
   killChart('cC1');
-  CH['cC1']=new Chart(document.getElementById('cC1'),{
-    type:'doughnut',
-    data:{labels:STATUSES,datasets:[{
-      data:STATUSES.map(s=>d.filter(r=>r.status===s).length),
-      backgroundColor:STATUSES.map(s=>SC[s].bd),borderColor:'#fff',borderWidth:3,hoverOffset:8
-    }]},
-    options:{responsive:true,cutout:'62%',plugins:{
-      legend:{position:'bottom',labels:{font:{size:11},padding:10}},
-      tooltip:{callbacks:{label:c=>` ${c.label}: ${c.raw.toLocaleString()} (${pct(c.raw,total)})`}}
-    }}
+  CH['cC1'] = new Chart(document.getElementById('cC1'), {
+    type: 'doughnut',
+    data: {
+      labels: STATUSES,
+      datasets: [{
+        data: STATUSES.map(function(s) { return d.filter(function(r) { return r.status === s; }).length; }),
+        backgroundColor: STATUSES.map(function(s) { return SC[s].bd; }),
+        borderColor: '#fff', borderWidth: 3, hoverOffset: 8
+      }]
+    },
+    options: {
+      responsive: true, cutout: '62%',
+      plugins: {
+        legend: {position: 'bottom', labels: {font: {size: 11}, padding: 10}},
+        tooltip: {callbacks: {label: function(c) { return ' ' + c.label + ': ' + c.raw.toLocaleString() + ' (' + pct(c.raw, total) + ')'; }}}
+      }
+    }
   });
 
+  /* Unit-wise Status Comparison */
   killChart('cC2');
-  CH['cC2']=new Chart(document.getElementById('cC2'),{
-    type:'bar',
-    data:{labels:units,datasets:STATUSES.map(s=>({
-      label:s, data:units.map(u=>d.filter(r=>r.unit===u&&r.status===s).length),
-      backgroundColor:SC[s].bg, borderColor:SC[s].bd, borderWidth:1, borderRadius:3,
-    }))},
-    options:bOpts()
+  CH['cC2'] = new Chart(document.getElementById('cC2'), {
+    type: 'bar',
+    data: {
+      labels: units,
+      datasets: STATUSES.map(function(s) {
+        return {
+          label: s,
+          data: units.map(function(u) { return d.filter(function(r) { return r.unit === u && r.status === s; }).length; }),
+          backgroundColor: SC[s].bg, borderColor: SC[s].bd, borderWidth: 1, borderRadius: 3
+        };
+      })
+    },
+    options: bOpts()
   });
 
+  /* In Progress by Unit */
   killChart('cC5');
-  CH['cC5']=new Chart(document.getElementById('cC5'),{
-    type:'bar',
-    data:{labels:units,datasets:[{
-      label:'In Progress',
-      data:units.map(u=>d.filter(r=>r.unit===u&&r.status==='In Progress').length),
-      backgroundColor:SC['In Progress'].bg, borderColor:SC['In Progress'].bd, borderWidth:1, borderRadius:4,
-    }]},
-    options:bOpts()
+  CH['cC5'] = new Chart(document.getElementById('cC5'), {
+    type: 'bar',
+    data: {
+      labels: units,
+      datasets: [{
+        label: 'In Progress',
+        data: units.map(function(u) { return d.filter(function(r) { return r.unit === u && r.status === 'In Progress'; }).length; }),
+        backgroundColor: SC['In Progress'].bg, borderColor: SC['In Progress'].bd, borderWidth: 1, borderRadius: 4
+      }]
+    },
+    options: bOpts()
   });
 
+  /* Monthly Pending vs Completed */
   killChart('cC4');
-  CH['cC4']=new Chart(document.getElementById('cC4'),{
-    type:'bar',
-    data:{labels:mkeys.map(mkLabel),datasets:STATUSES.map(s=>({
-      label:s,
-      data:mkeys.map(k=>{const[mo,yr]=k.split('|');return d.filter(r=>r.status===s&&r.mo===mo&&r.yr===yr).length;}),
-      backgroundColor:SC[s].bg, borderColor:SC[s].bd, borderWidth:1, borderRadius:3,
-    }))},
-    options:bOpts(true)
+  CH['cC4'] = new Chart(document.getElementById('cC4'), {
+    type: 'bar',
+    data: {
+      labels: mkeys.map(mkLabel),
+      datasets: STATUSES.map(function(s) {
+        return {
+          label: s,
+          data: mkeys.map(function(k) {
+            var parts = k.split('|');
+            return d.filter(function(r) { return r.status === s && r.mo === parts[0] && r.yr === parts[1]; }).length;
+          }),
+          backgroundColor: SC[s].bg, borderColor: SC[s].bd, borderWidth: 1, borderRadius: 3
+        };
+      })
+    },
+    options: bOpts(true)
   });
 
+  /* Year-over-Year by Status */
   killChart('cC3');
-  CH['cC3']=new Chart(document.getElementById('cC3'),{
-    type:'line',
-    data:{labels:years,datasets:STATUSES.map(s=>({
-      label:s, data:years.map(y=>d.filter(r=>r.yr===y&&r.status===s).length),
-      borderColor:SC[s].bd, backgroundColor:SC[s].lite,
-      borderWidth:2.2, pointRadius:4, pointHoverRadius:6, fill:false, tension:0.35,
-    }))},
-    options:bOpts()
+  CH['cC3'] = new Chart(document.getElementById('cC3'), {
+    type: 'line',
+    data: {
+      labels: years,
+      datasets: STATUSES.map(function(s) {
+        return {
+          label: s,
+          data: years.map(function(y) { return d.filter(function(r) { return r.yr === y && r.status === s; }).length; }),
+          borderColor: SC[s].bd, backgroundColor: SC[s].lite,
+          borderWidth: 2.2, pointRadius: 4, pointHoverRadius: 6, fill: false, tension: 0.35
+        };
+      })
+    },
+    options: bOpts()
   });
 }
 
-/* ---------- SHARED HELPERS ---------- */
-function bOpts(rotate=false){
+/* ===== SHARED CHART/UTILITY HELPERS ===== */
+function bOpts(rotate) {
   return {
-    responsive:true,
-    plugins:{
-      legend:{position:'top',labels:{font:{size:11},padding:10}},
-      tooltip:{callbacks:{label:c=>` ${c.dataset?.label||c.label}: ${(c.raw||0).toLocaleString()}`}}
+    responsive: true,
+    plugins: {
+      legend: {position: 'top', labels: {font: {size: 11}, padding: 10}},
+      tooltip: {callbacks: {label: function(c) { return ' ' + (c.dataset ? c.dataset.label : c.label) + ': ' + (c.raw || 0).toLocaleString(); }}}
     },
-    scales:{
-      x:{grid:{display:false},ticks:{font:{size:11},...(rotate?{maxRotation:45}:{})}},
-      y:{grid:{color:'#f0f0f0'},ticks:{font:{size:11},callback:v=>v.toLocaleString()}}
+    scales: {
+      x: {grid: {display: false}, ticks: {font: {size: 11}, maxRotation: rotate ? 45 : 0}},
+      y: {grid: {color: '#f0f0f0'}, ticks: {font: {size: 11}, callback: function(v) { return v.toLocaleString(); }}}
     }
   };
 }
-function sortedMKeys(d){
-  return uniq(d.map(r=>r.mo+'|'+r.yr).filter(v=>v!=='|'))
-    .sort((a,b)=>{ const[am,ay]=a.split('|');const[bm,by]=b.split('|'); return(+ay)-(+by)||(+am)-(+bm); });
-}
-function mkLabel(k){ const[m,y]=k.split('|'); return(MABB[(+m)-1]||m)+(y?" '"+y.slice(2):''); }
-function pct(n,t){ return t?Math.round(n/t*100)+'%':'0%'; }
-function killChart(id){ if(CH[id]){CH[id].destroy();delete CH[id];} }
-const uniq=arr=>[...new Set(arr)];
 
-function pgr(id,total,cur,cb){
-  const el=document.getElementById(id);
-  const pages=Math.ceil(total/PAGE);
-  if(pages<=1){el.innerHTML=`<span class="pi">${total.toLocaleString()} records</span>`;return;}
-  el.innerHTML='';
-  const mk=(label,page,disabled,active)=>{
-    const btn=document.createElement('button'); btn.textContent=label; btn.disabled=disabled;
-    if(active) btn.classList.add('cur');
-    if(!disabled) btn.addEventListener('click',()=>cb(page));
+function sortedMKeys(d) {
+  return uniq(d.map(function(r) { return r.mo + '|' + r.yr; }).filter(function(v) { return v !== '|'; }))
+    .sort(function(a, b) {
+      var am = a.split('|'), bm = b.split('|');
+      return (+am[1]) - (+bm[1]) || (+am[0]) - (+bm[0]);
+    });
+}
+
+function mkLabel(k) {
+  var parts = k.split('|');
+  return (MABB[(+parts[0]) - 1] || parts[0]) + (parts[1] ? " '" + parts[1].slice(2) : '');
+}
+
+function pct(n, t) { return t ? Math.round(n / t * 100) + '%' : '0%'; }
+
+function killChart(id) { if (CH[id]) { CH[id].destroy(); delete CH[id]; } }
+
+function uniq(arr) {
+  var seen = {}, out = [];
+  for (var i = 0; i < arr.length; i++) {
+    if (!seen[arr[i]]) { seen[arr[i]] = true; out.push(arr[i]); }
+  }
+  return out;
+}
+
+function pgr(id, total, cur, cb) {
+  var el = document.getElementById(id);
+  var pages = Math.ceil(total / PAGE_SIZE);
+  if (pages <= 1) { el.innerHTML = '<span class="pi">' + total.toLocaleString() + ' records</span>'; return; }
+  el.innerHTML = '';
+  function mk(label, page, disabled, active) {
+    var btn = document.createElement('button');
+    btn.textContent = label;
+    btn.disabled = !!disabled;
+    if (active) btn.classList.add('cur');
+    if (!disabled) btn.addEventListener('click', function() { cb(page); });
     el.appendChild(btn);
-  };
-  mk('‹',cur-1,cur===1,false);
-  let s=Math.max(1,cur-3),e=Math.min(pages,s+6); if(e-s<6) s=Math.max(1,e-6);
-  for(let p=s;p<=e;p++) mk(String(p),p,false,p===cur);
-  mk('›',cur+1,cur===pages,false);
-  const info=document.createElement('span'); info.className='pi';
-  info.textContent=`${total.toLocaleString()} records · Page ${cur}/${pages}`;
+  }
+  mk('‹', cur - 1, cur === 1, false);
+  var s = Math.max(1, cur - 3), e = Math.min(pages, s + 6);
+  if (e - s < 6) s = Math.max(1, e - 6);
+  for (var p = s; p <= e; p++) mk(String(p), p, false, p === cur);
+  mk('›', cur + 1, cur === pages, false);
+  var info = document.createElement('span');
+  info.className = 'pi';
+  info.textContent = total.toLocaleString() + ' records \u00B7 Page ' + cur + '/' + pages;
   el.appendChild(info);
 }
 
-let _tt;
-function toast(msg,type='in'){
-  const el=document.getElementById('toast'); el.className=type;
-  document.getElementById('tmsg').textContent=msg;
-  el.classList.add('show'); clearTimeout(_tt);
-  _tt=setTimeout(()=>el.classList.remove('show'),4000);
+function esc(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function escAttr(s) { return String(s || '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+var _tt;
+function toast(msg, type) {
+  type = type || 'in';
+  var el = document.getElementById('toast');
+  el.className = type;
+  document.getElementById('tmsg').textContent = msg;
+  el.classList.add('show');
+  clearTimeout(_tt);
+  _tt = setTimeout(function() { el.classList.remove('show'); }, 4000);
 }
 
-// Auto-load on page ready
+/* ===== BOOT ===== */
 window.addEventListener('load', autoLoad);
-
 </script>
 </body>
 </html>
